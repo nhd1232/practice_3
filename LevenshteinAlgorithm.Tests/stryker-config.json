@@ -1,0 +1,21 @@
+{
+  "stryker-config": {
+    "solution": "..\\LevenshteinAlgorithm.sln",
+    "project": "LevenshteinAlgorithm.csproj",
+
+    "reporters": [ "progress", "html", "json" ],
+    "report-file-name": "mutation-report",
+
+    "mutation-level": "Standard",
+    "coverage-analysis": "perTest",
+
+    "mutate": [
+      "**/LevenshteinDp.cs",
+      "**/LevenshteinHirschberg.cs",
+      "**/LevenshteinEngine.cs",
+      "**/EditScriptApplier.cs",
+      "**/JsonStore.cs",
+      "**/Settings.cs"
+    ]
+  }
+}

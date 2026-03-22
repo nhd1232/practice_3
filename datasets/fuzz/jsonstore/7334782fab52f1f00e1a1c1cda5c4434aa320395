@@ -1,0 +1,9 @@
+[
+  {
+    "input": {
+      "source": "кот",
+      "target": "код"
+    },
+    "algorithm": "hirschberg"
+  }
+]

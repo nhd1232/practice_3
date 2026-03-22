@@ -1,0 +1,9 @@
+{
+  "family": "heterogeneous-small",
+  "alphabet": "abcdxyz",
+  "sourceLength": 128,
+  "targetLength": 128,
+  "mutationRate": 0.2,
+  "source": "yaaycbbbyayyxaxdaaabbxxaxbyyyxdbdxczzazzbydccbbzcaadaczcxczaydxadaxczyxzcxbyaaybzcazbzadcdyzcbccbycyyyaxybxybbddcyyxbyczzzabzazc",
+  "target": "ycaacbdayabyxaxdaadbzxaaxbdyyxdbdxczbazzbydccbbzcaydaczcxczzcdxadaxczyxzcxbyaayazbazdzadcdyxcbccaycyyaaxybzzbbddcyyxxydzzzybzazc"
+}

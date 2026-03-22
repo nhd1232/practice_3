@@ -1,0 +1,12 @@
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.AssemblyInfo.cs
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.sourcelink.json
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\bin\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.deps.json
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\bin\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.dll
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\bin\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.pdb
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.dll
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\refint\LevenshteinAlgorithm.StaticAnalysis.dll
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\LevenshteinAlgorithm.StaticAnalysis.pdb
+C:\Users\User\source\repos\LevenshteinAlgorithm\StaticAnalysis\obj\Release\net8.0\ref\LevenshteinAlgorithm.StaticAnalysis.dll

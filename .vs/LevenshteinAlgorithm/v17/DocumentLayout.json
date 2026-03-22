@@ -1,0 +1,606 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\steps\\jsonbatchprocessingsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\steps\\jsonbatchprocessingsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\steps\\interactivedistancesteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\steps\\interactivedistancesteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\steps\\editscripttraceabilitysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\steps\\editscripttraceabilitysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\steps\\algorithmselectionsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\steps\\algorithmselectionsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\steps\\algorithmcomparisonloadsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\steps\\algorithmcomparisonloadsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\json_batch_processing.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\json_batch_processing.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\interactive_distance_calculation.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\interactive_distance_calculation.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\edit_script_traceability.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\edit_script_traceability.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\algorithm_selection_and_fallback.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\algorithm_selection_and_fallback.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\algorithm_comparison_load.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\algorithm_comparison_load.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\spectests_knownexamples.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\spectests_knownexamples.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\features\\algorithm_comparison_load.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\features\\algorithm_comparison_load.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\structuraltests_buildoperations_statementandbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\structuraltests_buildoperations_statementandbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\mutationkillertests_duplicatechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\mutationkillertests_duplicatechecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\stryker-config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\stryker-config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\algorithmkindparsertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\algorithmkindparsertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\crossalgorithmconsistencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\crossalgorithmconsistencytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\levenshteinengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\levenshteinengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\matchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\matchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\recorditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\recorditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\istringdistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\istringdistance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\editscriptapplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\editscriptapplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\jsonstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\jsonstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\mockingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\mockingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\negativetests_editscriptapplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\negativetests_editscriptapplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\levenshteinhirschberg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\levenshteinhirschberg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\levenshteindp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\levenshteindp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\jsonstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\jsonstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\strykeroutput\\2026-02-19.20-13-37\\reports\\mutation-report.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\strykeroutput\\2026-02-19.20-13-37\\reports\\mutation-report.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm.tests\\levenshteinalgorithm.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C3FBA59-F663-4539-8369-DF030B12D889}|LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj|solutionrelative:levenshteinalgorithm.tests\\levenshteinalgorithm.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|c:\\users\\user\\source\\repos\\levenshteinalgorithm\\levenshteinalgorithm\\levenshteinalgorithm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4147B52-CF55-4F01-8570-C6B29F7A0B70}|LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj|solutionrelative:levenshteinalgorithm\\levenshteinalgorithm.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\new.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "json_batch_processing.feature",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\json_batch_processing.feature",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\json_batch_processing.feature",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\json_batch_processing.feature",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\json_batch_processing.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-05T07:49:23.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AlgorithmComparisonLoadSteps.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.cs",
+              "ViewState": "AgIAADQCAAAAAAAAAAAuwEgCAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:52:14.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlgorithmSelectionSteps.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwGcAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:51:33.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditScriptTraceabilitySteps.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\EditScriptTraceabilitySteps.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\EditScriptTraceabilitySteps.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\EditScriptTraceabilitySteps.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\EditScriptTraceabilitySteps.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAwH4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:51:50.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InteractiveDistanceSteps.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\InteractiveDistanceSteps.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\InteractiveDistanceSteps.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\InteractiveDistanceSteps.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\InteractiveDistanceSteps.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAkwIAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:50:32.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JsonBatchProcessingSteps.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\JsonBatchProcessingSteps.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\JsonBatchProcessingSteps.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\JsonBatchProcessingSteps.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\JsonBatchProcessingSteps.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAuwKEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:51:09.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "interactive_distance_calculation.feature",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\interactive_distance_calculation.feature",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\interactive_distance_calculation.feature",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\interactive_distance_calculation.feature",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\interactive_distance_calculation.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-05T07:45:54.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "edit_script_traceability.feature",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\edit_script_traceability.feature",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\edit_script_traceability.feature",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\edit_script_traceability.feature",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\edit_script_traceability.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-05T07:50:17.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "algorithm_selection_and_fallback.feature",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_selection_and_fallback.feature",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\algorithm_selection_and_fallback.feature",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_selection_and_fallback.feature",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\algorithm_selection_and_fallback.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-05T07:49:55.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "algorithm_comparison_load.feature",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBYAAABUAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-09T19:08:03.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SpecTests_KnownExamples.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\SpecTests_KnownExamples.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\SpecTests_KnownExamples.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\SpecTests_KnownExamples.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\SpecTests_KnownExamples.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:31:09.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AlgorithmSelectionSteps.RuBindings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmSelectionSteps.RuBindings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:09:37.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AlgorithmComparisonLoadSteps.RuBindings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Steps\\AlgorithmComparisonLoadSteps.RuBindings.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:09:24.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "algorithm_comparison_load.feature.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\Features\\algorithm_comparison_load.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T12:21:31.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StructuralTests_BuildOperations_StatementAndBranch.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\StructuralTests_BuildOperations_StatementAndBranch.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\StructuralTests_BuildOperations_StatementAndBranch.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\StructuralTests_BuildOperations_StatementAndBranch.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\StructuralTests_BuildOperations_StatementAndBranch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:19:59.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LevenshteinEngine.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinEngine.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\LevenshteinEngine.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinEngine.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\LevenshteinEngine.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwEUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:39:16.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CrossAlgorithmConsistencyTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\CrossAlgorithmConsistencyTests.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\CrossAlgorithmConsistencyTests.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\CrossAlgorithmConsistencyTests.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\CrossAlgorithmConsistencyTests.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T15:27:28.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AlgorithmKindParserTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\AlgorithmKindParserTests.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\AlgorithmKindParserTests.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\AlgorithmKindParserTests.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\AlgorithmKindParserTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:58:42.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "stryker-config.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\stryker-config.json",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\stryker-config.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\stryker-config.json",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\stryker-config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T14:37:34.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MutationKillerTests_DuplicateChecker.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\MutationKillerTests_DuplicateChecker.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\MutationKillerTests_DuplicateChecker.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\MutationKillerTests_DuplicateChecker.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\MutationKillerTests_DuplicateChecker.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwGcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T14:47:36.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MatchResult.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\MatchResult.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\MatchResult.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\MatchResult.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\MatchResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:38:26.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\Program.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\Program.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:17:47.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RecordItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\RecordItem.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\RecordItem.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\RecordItem.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\RecordItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:38:16.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IStringDistance.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\IStringDistance.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\IStringDistance.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\IStringDistance.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\IStringDistance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:38:47.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EditScriptApplier.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\EditScriptApplier.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\EditScriptApplier.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\EditScriptApplier.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\EditScriptApplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:39:09.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "JsonStoreTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\JsonStoreTests.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\JsonStoreTests.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\JsonStoreTests.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\JsonStoreTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwMoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T18:58:15.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MockingTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\MockingTests.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\MockingTests.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\MockingTests.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\MockingTests.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T15:29:54.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NegativeTests_EditScriptApplier.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\NegativeTests_EditScriptApplier.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\NegativeTests_EditScriptApplier.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\NegativeTests_EditScriptApplier.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\NegativeTests_EditScriptApplier.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T15:06:01.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\Settings.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\Settings.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\Settings.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\Settings.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:38:36.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LevenshteinHirschberg.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinHirschberg.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\LevenshteinHirschberg.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinHirschberg.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\LevenshteinHirschberg.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:39:02.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LevenshteinDp.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinDp.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\LevenshteinDp.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinDp.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\LevenshteinDp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:38:54.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "JsonStore.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\JsonStore.cs",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\JsonStore.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\JsonStore.cs",
+              "RelativeToolTip": "LevenshteinAlgorithm\\JsonStore.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T15:39:22.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "mutation-report.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\StrykerOutput\\2026-02-19.20-13-37\\reports\\mutation-report.json",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\StrykerOutput\\2026-02-19.20-13-37\\reports\\mutation-report.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\StrykerOutput\\2026-02-19.20-13-37\\reports\\mutation-report.json",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\StrykerOutput\\2026-02-19.20-13-37\\reports\\mutation-report.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T17:23:38.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LevenshteinAlgorithm.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj",
+              "RelativeToolTip": "LevenshteinAlgorithm.Tests\\LevenshteinAlgorithm.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-19T13:31:37.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LevenshteinAlgorithm.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj",
+              "RelativeDocumentMoniker": "LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\LevenshteinAlgorithm\\LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj",
+              "RelativeToolTip": "LevenshteinAlgorithm\\LevenshteinAlgorithm.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-19T13:28:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "new.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\new.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\new.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\new.json",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\new.json",
+              "ViewState": "AgIAABYAAAAAAAAAAAAvwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T08:17:38.677Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

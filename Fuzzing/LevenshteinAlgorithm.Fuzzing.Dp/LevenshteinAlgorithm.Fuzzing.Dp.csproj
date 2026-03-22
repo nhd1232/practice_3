@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>LevenshteinAlgorithm.Fuzzing.Dp</AssemblyName>
+    <DefineConstants>$(DefineConstants);FUZZING_BUGS</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\LevenshteinAlgorithm\*.cs" Exclude="..\..\LevenshteinAlgorithm\Program.cs" />
+    <Compile Include="..\Shared\FuzzInput.cs" Link="FuzzInput.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="WinSharpFuzz">
+      <HintPath>..\..\.tools\.store\winsharpfuzz.commandline\1.0.0\winsharpfuzz.commandline\1.0.0\tools\net5.0\any\WinSharpFuzz.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="WinSharpFuzz.Common">
+      <HintPath>..\..\.tools\.store\winsharpfuzz.commandline\1.0.0\winsharpfuzz.commandline\1.0.0\tools\net5.0\any\WinSharpFuzz.Common.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>WinSharpFuzz.Instrument</id>
+    <version>1.0.0</version>
+    <title>WinSharpFuzz.Instrument</title>
+    <authors>Nathaniel Bennett</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <description>Command-line tool to instrument libraries for WinSharpFuzz</description>
+    <copyright>Copyright © 2021, Nathaniel Bennett</copyright>
+    <tags>fuzzing testing fuzz-testing fuzzer libfuzzer windows</tags>
+    <packageTypes>
+      <packageType name="DotnetTool" />
+    </packageTypes>
+    <repository type="git" url="https://github.com/nathaniel-bennett/winsharpfuzz.git" />
+  </metadata>
+</package>

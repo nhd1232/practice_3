@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0/win-x64": {
+      "winsharpfuzz.commandline/1.0.0": {
+        "type": "package",
+        "tools": {
+          "tools/net5.0/any/DotnetToolSettings.xml": {},
+          "tools/net5.0/any/WinSharpFuzz.CommandLine.deps.json": {},
+          "tools/net5.0/any/WinSharpFuzz.CommandLine.dll": {},
+          "tools/net5.0/any/WinSharpFuzz.CommandLine.pdb": {},
+          "tools/net5.0/any/WinSharpFuzz.CommandLine.runtimeconfig.json": {},
+          "tools/net5.0/any/WinSharpFuzz.Common.dll": {},
+          "tools/net5.0/any/WinSharpFuzz.Common.pdb": {},
+          "tools/net5.0/any/WinSharpFuzz.dll": {},
+          "tools/net5.0/any/WinSharpFuzz.pdb": {},
+          "tools/net5.0/any/WinSharpFuzz.xml": {},
+          "tools/net5.0/any/dnlib.dll": {},
+          "tools/net5.0/any/winsharpfuzz-libfuzzer-x64.exe": {},
+          "tools/net5.0/any/winsharpfuzz-libfuzzer-x86.exe": {}
+        }
+      }
+    }
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {}
+}

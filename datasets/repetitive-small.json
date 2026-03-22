@@ -1,0 +1,9 @@
+{
+  "family": "repetitive-small",
+  "alphabet": "ab",
+  "sourceLength": 64,
+  "targetLength": 64,
+  "mutationRate": 0.1,
+  "source": "abababababababababababababababababababababababababababababababab",
+  "target": "abababababaaabababababababababababababaaabababababababababababab"
+}
