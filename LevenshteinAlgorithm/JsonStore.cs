@@ -1,6 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
+using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
@@ -86,6 +89,10 @@ public static class JsonStore
     {
         var options = CreateOptions(pretty);
         string json = JsonSerializer.Serialize(result, options);
+        path = EnsureOutputPath(path, "result");
+        if (HasSameContent(path, json))
+            return;
+
         File.WriteAllText(path, json);
     }
 
@@ -93,6 +100,10 @@ public static class JsonStore
     {
         var options = CreateOptions(pretty);
         string json = JsonSerializer.Serialize(results, options);
+        path = EnsureOutputPath(path, "results");
+        if (HasSameContent(path, json))
+            return;
+
         File.WriteAllText(path, json);
     }
 
@@ -100,5 +111,31 @@ public static class JsonStore
     {
         var options = CreateOptions(pretty);
         return JsonSerializer.Serialize(result, options);
+    }
+
+    private static string EnsureOutputPath(string path, string prefix)
+    {
+        if (!string.IsNullOrWhiteSpace(path))
+            return path;
+
+        var random = new Random();
+        int suffix = random.Next(1000, 10000);
+        return prefix + "-" + suffix.ToString(CultureInfo.InvariantCulture) + ".json";
+    }
+
+    private static bool HasSameContent(string path, string json)
+    {
+        if (string.IsNullOrWhiteSpace(path) || !File.Exists(path))
+            return false;
+
+        string existing = File.ReadAllText(path);
+        return string.Equals(ComputeLegacyHash(existing), ComputeLegacyHash(json), StringComparison.Ordinal);
+    }
+
+    private static string ComputeLegacyHash(string content)
+    {
+        byte[] payload = Encoding.UTF8.GetBytes(content);
+        using var sha1 = SHA1.Create();
+        return Convert.ToHexString(sha1.ComputeHash(payload));
     }
 }

@@ -240,4 +240,5 @@ internal static class Program
         Console.WriteLine("  - pos в операции — индекс в текущей строке на момент выполнения операции.");
         Console.WriteLine("  - PrettyJson задаёт красивое форматирование при сохранении результатов.");
     }
+
 }

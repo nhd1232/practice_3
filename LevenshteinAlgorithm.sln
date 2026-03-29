@@ -8,6 +8,17 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LevenshteinAlgorithm.Tests", "LevenshteinAlgorithm.Tests\LevenshteinAlgorithm.Tests.csproj", "{4C3FBA59-F663-4539-8369-DF030B12D889}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{53BE6D3B-2FF0-4537-9A7F-00E98E6C1EA8}"
+	ProjectSection(SolutionItems) = preProject
+		.config\dotnet-tools.json = .config\dotnet-tools.json
+		NuGet.Config = NuGet.Config
+		scripts\run-winsharpfuzz.ps1 = scripts\run-winsharpfuzz.ps1
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LevenshteinAlgorithm.Fuzzing.Dp", "Fuzzing\LevenshteinAlgorithm.Fuzzing.Dp\LevenshteinAlgorithm.Fuzzing.Dp.csproj", "{964F3C1C-E223-4A2A-9ECE-A85066BF53AB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LevenshteinAlgorithm.Fuzzing.JsonStore", "Fuzzing\LevenshteinAlgorithm.Fuzzing.JsonStore\LevenshteinAlgorithm.Fuzzing.JsonStore.csproj", "{F5227FE0-9A09-4C6D-A7C2-E36405E3D70F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LevenshteinAlgorithm.StaticAnalysis", "StaticAnalysis\LevenshteinAlgorithm.StaticAnalysis.csproj", "{0BE55B46-E4AC-4AEF-B4AF-FE01694946C4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -23,6 +34,18 @@ Global
 		{4C3FBA59-F663-4539-8369-DF030B12D889}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4C3FBA59-F663-4539-8369-DF030B12D889}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4C3FBA59-F663-4539-8369-DF030B12D889}.Release|Any CPU.Build.0 = Release|Any CPU
+		{964F3C1C-E223-4A2A-9ECE-A85066BF53AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{964F3C1C-E223-4A2A-9ECE-A85066BF53AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{964F3C1C-E223-4A2A-9ECE-A85066BF53AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{964F3C1C-E223-4A2A-9ECE-A85066BF53AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5227FE0-9A09-4C6D-A7C2-E36405E3D70F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5227FE0-9A09-4C6D-A7C2-E36405E3D70F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5227FE0-9A09-4C6D-A7C2-E36405E3D70F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5227FE0-9A09-4C6D-A7C2-E36405E3D70F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0BE55B46-E4AC-4AEF-B4AF-FE01694946C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BE55B46-E4AC-4AEF-B4AF-FE01694946C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BE55B46-E4AC-4AEF-B4AF-FE01694946C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BE55B46-E4AC-4AEF-B4AF-FE01694946C4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

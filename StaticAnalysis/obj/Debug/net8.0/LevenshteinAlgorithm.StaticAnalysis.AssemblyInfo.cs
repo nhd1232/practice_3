@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LevenshteinAlgorithm.StaticAnalysis")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f739403af6edd3de6ef1fdd3a16c810f21de7df")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67faf97a5e9802375901a9219ef6e397c99ecc00")]
 [assembly: System.Reflection.AssemblyProductAttribute("LevenshteinAlgorithm.StaticAnalysis")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LevenshteinAlgorithm.StaticAnalysis")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

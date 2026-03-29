@@ -10,7 +10,6 @@
 
   <ItemGroup>
     <Compile Include="..\LevenshteinAlgorithm\*.cs" Exclude="..\LevenshteinAlgorithm\Program.cs" />
-    <Compile Include="StaticAnalysisSamples.cs" />
   </ItemGroup>
 
   <ItemGroup>
